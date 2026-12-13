@@ -9,12 +9,13 @@ Cloned into the workspace `D:\1WorkDotnet\AppTravelGuide`, next to the backend r
 
 | Project | Content |
 |---|---|
-| `AppTravelGuideShared.Contracts` | routes (`ApiRoutes`), API client (`AppTravelGuideApiClient`: the current user and login so far) |
+| `AppTravelGuideShared.Contracts` | routes (`ApiRoutes`), request and response models (`Models`), the errors the endpoints answer with (`ErrorModels`), API client (`AppTravelGuideApiClient`: the current user and login so far) |
 | `AppTravelGuideShared.Contracts.Tests` | xUnit tests |
 
-Solution: `AppTravelGuideShared.slnx`. The library becomes a BaGetter package once SupportTools registers it (project
-`AppTravelGuideShared`, package workspace `D:\1WorkPackages\AppTravelGuideShared`); until then AppTravelGuide refers
-to this clone with a ProjectReference, which SupportTools' "Distribute all packages" switches to the package.
+Solution: `AppTravelGuideShared.slnx`. The library is a BaGetter package (SupportTools project
+`AppTravelGuideShared`, package workspace `D:\1WorkPackages\AppTravelGuideShared`); a change is tested through a
+temporary ProjectReference from AppTravelGuide to this clone, which SupportTools' "Distribute all packages" switches
+back to the package.
 
 ## Build
 
