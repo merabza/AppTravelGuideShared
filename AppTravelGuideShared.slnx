@@ -1,0 +1,11 @@
+<Solution>
+    <Folder Name="/Solution Items/">
+        <File Path=".editorconfig" />
+        <File Path="Directory.Build.props" />
+        <File Path="Directory.Packages.props" />
+    </Folder>
+    <Folder Name="/Tests/">
+        <Project Path="AppTravelGuideShared.Contracts.Tests/AppTravelGuideShared.Contracts.Tests.csproj" />
+    </Folder>
+    <Project Path="AppTravelGuideShared.Contracts/AppTravelGuideShared.Contracts.csproj" />
+</Solution>
